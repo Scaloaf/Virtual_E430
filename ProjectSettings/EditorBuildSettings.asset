@@ -6,5 +6,5 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes: []
   m_configObjects:
-    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 85d84fda895cd4935bebaf3a06ab6f04,
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 7334b34d4810de7468da11ceacb59607,
       type: 2}
