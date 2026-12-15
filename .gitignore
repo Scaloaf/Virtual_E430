@@ -59,3 +59,9 @@ sysinfo.txt
 crashlytics-build.properties
 
 .idea
+
+# User-specific editor settings
+/[Uu]ser[Ss]ettings/
+
+# Temporary staging folders
+/_pkg_staging/
